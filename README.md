@@ -1,5 +1,7 @@
 # InvariantLab
 
+> AI-assisted DeFi invariant discovery and fork-ready exploit verification for agentic Web3 workflows.
+
 AI-assisted DeFi invariant discovery and Foundry-based exploit verification agent.
 
 InvariantLab is a hackathon PoC for converting DeFi security reasoning into an execution decision. It focuses on economic invariants such as vault launch state, share accounting, total assets, oracle value, liquidation debt, and settlement state.
@@ -57,6 +59,53 @@ Demo video asset:
 
 ```text
 demo/invariantlab-demo.mp4
+```
+
+DoraHacks playbook:
+
+```text
+docs/dorahacks-playbook.md
+```
+
+## DoraHacks / Casper Buildathon Checklist
+
+InvariantLab is submitted as an agentic security MVP. The current public demo is a local verification agent. Casper testnet deployment metadata should be added to the BUIDL page after deployment.
+
+Repository metadata:
+
+```text
+Name: invariantlab
+Topics: casper-blockchain, casper-network, buildathon, ai-agent, defi-security, invariant-testing
+Website: https://github.com/lausiv7/invariantlab
+```
+
+Required BUIDL deployment fields:
+
+```text
+Casper contract package hash: TODO after testnet deployment
+Sample Casper testnet transaction: TODO after testnet deployment
+Deployment description: InvariantLab agent registry / verification attestation MVP.
+```
+
+Deployment notes:
+
+```text
+docs/casper-testnet-deployment.md
+```
+
+Quick test instructions:
+
+```bash
+python3 scripts/invariantlab_demo.py --sample
+python3 scripts/invariantlab_demo.py --sample --agent-check
+python3 scripts/invariantlab_demo.py --sample --json
+```
+
+Expected decision:
+
+```text
+agent_decision: BLOCK
+agent_reason: economic invariant violation detected before execution
 ```
 
 Logo:
@@ -120,6 +169,8 @@ InvariantLab is a safety agent for DeFi workflows. Before an agent moves capital
 scripts/invariantlab_demo.py
 examples/sample_foundry_output.txt
 docs/architecture.md
+docs/dorahacks-playbook.md
+docs/casper-testnet-deployment.md
 docs/ethglobal-newyork2026-submission.md
 docs/061-dorahacks-casper-agentic-buildathon-submission.md
 docs/062-dorahacks-mantle-turing-test-submission.md
@@ -127,4 +178,4 @@ docs/062-dorahacks-mantle-turing-test-submission.md
 
 ## Roadmap
 
-The next step is a mainnet-fork adapter. Local Foundry tests are fast for hypothesis validation; fork replay is stronger for production-state evidence.
+The next step is a Casper testnet attestation adapter and a mainnet-fork adapter. Local Foundry tests are fast for hypothesis validation; fork replay and testnet attestations are stronger for production-state evidence.
